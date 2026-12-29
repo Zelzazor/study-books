@@ -1076,7 +1076,7 @@ const qText = q => md(q.q) + (q.code ? codeHTML(typeof q.code === 'string' ? {co
 /* practice-style question card; onResult(ok|null) */
 function questionCard(q0, qid, opts) {
   opts = opts || {}; const card = h('div', {class: 'card q'});
-  const meta = '<div class="qh">' + (opts.label ? '<span class="chip acc">' + esc(opts.label) + '</span>' : '') + (q0.difficulty ? '<span class="diff ' + esc(q0.difficulty) + '">' + esc(q0.difficulty) + '</span>' : '') + (opts.topic && TMAP[opts.topic] ? '<span>' + esc(UNIT + ' ' + TMAP[opts.topic].num + ' · ' + TMAP[opts.topic].title) + '</span>' : '') + '</div>';
+  const meta = '<div class="qh">' + (opts.label ? '<span class="chip acc">' + esc(opts.label) + '</span>' : '') + (q0.difficulty ? '<span class="diff ' + esc(q0.difficulty) + '">' + esc(({easy: 'Fácil', medium: 'Media', hard: 'Difícil'})[q0.difficulty] || q0.difficulty) + '</span>' : '') + (opts.topic && TMAP[opts.topic] ? '<span>' + esc(UNIT + ' ' + TMAP[opts.topic].num + ' · ' + TMAP[opts.topic].title) + '</span>' : '') + '</div>';
   function render() {
     const q = permView(q0, newPerm(q0)); // new option order on every render, including "Try again"
     card.innerHTML = meta + '<div class="qt">' + qText(q) + '</div>';
