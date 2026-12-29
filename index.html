@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis cursos</title>
+<style>
+  :root { color-scheme: light dark; --accent: #0b6e75; }
+  @media (prefers-color-scheme: dark) { :root { --accent: #5fc7ce; } }
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; }
+  ul { list-style: none; padding: 0; }
+  li a { display: block; padding: 1rem; margin-bottom: .75rem; border: 1px solid #8886; border-radius: 12px; text-decoration: none; color: inherit; }
+  li a:hover, li a:focus { border-color: var(--accent); }
+  strong { display: block; color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mis cursos</h1>
+  <p>Cursos interactivos para aprender a tu ritmo.</p>
+  <ul>
+    <!-- Add one <li> per course -->
+    <li><a href="quarkus/"><strong>Quarkus desde cero</strong>9 capítulos: inyección de dependencias, APIs REST, datos, concurrencia, pruebas y producción.</a></li>
+  </ul>
+</main>
+</body>
+</html>
